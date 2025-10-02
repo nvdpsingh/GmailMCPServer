@@ -7,7 +7,7 @@ This guide explains how to integrate the Gmail MCP Server with other projects.
 ### Core Files (Required)
 - `gmail_mcp_server.py` - Main MCP server implementation
 - `requirements.txt` - Python dependencies
-- `gcp-oauth.keys.json` - Your GCP OAuth credentials
+- `gcp-oauth.keys.json` - Your GCP OAuth credentials (create from example)
 
 ### Configuration Files (Optional)
 - `mcp_config.json` - MCP client configuration template
@@ -23,7 +23,8 @@ Copy these files to your project:
 ```bash
 cp gmail_mcp_server.py /path/to/your/project/
 cp requirements.txt /path/to/your/project/
-cp gcp-oauth.keys.json /path/to/your/project/
+cp gcp-oauth.keys.json.example /path/to/your/project/gcp-oauth.keys.json
+# Edit gcp-oauth.keys.json with your actual credentials
 ```
 
 ### 2. Install Dependencies

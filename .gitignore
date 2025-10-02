@@ -48,5 +48,6 @@ Thumbs.db
 token.pickle
 *.log
 
-# Sensitive files (keep gcp-oauth.keys.json for demo, but add to .gitignore in production)
-# gcp-oauth.keys.json
+# Sensitive files - NEVER commit these
+gcp-oauth.keys.json
+*.keys.json

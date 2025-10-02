@@ -68,9 +68,15 @@ Mark an email as read or unread.
 
 ## Configuration
 
-- **Credentials file:** `gcp-oauth.keys.json` (your GCP OAuth credentials)
+- **Credentials file:** `gcp-oauth.keys.json` (your GCP OAuth credentials - see `gcp-oauth.keys.json.example`)
 - **Token file:** `token.pickle` (created automatically after authentication)
 - **MCP config:** `mcp_config.json` (for MCP client configuration)
+
+### Setup Credentials
+
+1. Copy `gcp-oauth.keys.json.example` to `gcp-oauth.keys.json`
+2. Replace the placeholder values with your actual GCP OAuth credentials
+3. Ensure Gmail API is enabled in your Google Cloud project
 
 ## Integration
 
